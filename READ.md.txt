@@ -1,0 +1,33 @@
+
+# Credit Scoring Model
+
+##  Overview
+This project predicts whether a borrower will default on a loan within two years using machine learning.
+
+##  Objective
+Build a classification model to assess credit risk.
+
+##  Tech Used
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+##  Steps
+- Data loading & exploration
+- Handling missing values
+- Feature selection
+- Train-test split
+- Feature scaling
+- Model training (Logistic Regression)
+- Evaluation (Classification Report & ROC-AUC)
+
+##  Results
+- ROC-AUC Score: ~0.79
+The model performs well in identifying defaulters (high recall), which is important in credit risk problems. However, precision is lower due to class imbalance, indicating some false alarms.
+
+##  Demo Video
+https://drive.google.com/file/d/1BRAV_HD5o1MAT99rcEmwpCCYQ4mcIlqR/view?usp=sharing
+
+##  Author
+Mahnoor Naeem 
